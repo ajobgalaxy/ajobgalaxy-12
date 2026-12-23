@@ -1,0 +1,4 @@
+<lint>
+  <issue id="OldTargetApi" severity="warning" />
+  <issue id="GradleDependency" severity="warning" />
+</lint>
